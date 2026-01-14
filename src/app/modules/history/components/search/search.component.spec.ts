@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { HijoPageComponent } from './hijo-page.component';
+import { SearchComponent } from './search.component';
 
-describe('HijoPageComponent', () => {
-  let component: HijoPageComponent;
-  let fixture: ComponentFixture<HijoPageComponent>;
+describe('SearchComponent', () => {
+  let component: SearchComponent;
+  let fixture: ComponentFixture<SearchComponent>;
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [HijoPageComponent]
+      declarations: [SearchComponent]
     });
-    fixture = TestBed.createComponent(HijoPageComponent);
+    fixture = TestBed.createComponent(SearchComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
